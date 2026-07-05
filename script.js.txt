@@ -1,0 +1,27 @@
+const questions = [
+"What was your first impression of me?",
+"What is your favourite memory of us?",
+"What is one thing you admire most about me?",
+"What dream should we achieve together?",
+"What always makes you smile?",
+"What is your favourite date we've had?",
+"If we travelled anywhere together, where would we go?",
+"What little thing reminds you of me?",
+"What is one thing you've never told me?",
+"What song describes our relationship?",
+"If we were in a movie, what genre would it be?",
+"What nickname would you give me?",
+"What makes our relationship unique?",
+"What is your biggest wish for us?",
+"What is something we should do this year?",
+"What is your favourite photo of us?",
+"What would our dream house look like?",
+"What food describes our relationship?",
+"What made you fall in love with me?",
+"What makes you feel most loved?"
+];
+
+function generateQuestion(){
+    const random = Math.floor(Math.random()*questions.length);
+    document.getElementById("question").innerHTML="💖 "+questions[random];
+}
